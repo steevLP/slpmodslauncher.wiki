@@ -1,1 +1,1 @@
-Copyright: SLPNetwork! Do not Reupload this Sourcecode as your own. All Rights Reserved.
+Copyright: SLPNetwork! Do not Reupload this Sourcecode as your own with out Crediting. All Rights Reserved.
