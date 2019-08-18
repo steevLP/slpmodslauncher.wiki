@@ -1,0 +1,1 @@
+Copyright: SLPNetwork! Do not Reupload this Sourcecode as your own. All Rights Reserved.
