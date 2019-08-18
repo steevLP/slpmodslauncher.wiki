@@ -1,5 +1,5 @@
 # Configuration
-Congratulation, you did the very basics steps to set up the launcher. It's currently on my API'S and I'm pretty sure you want your own right? ;) It's as easy as just updating a few Configs.
+Congratulations, you did the very basic steps to set up the launcher. It's currently on my API'S and I'm pretty sure you want your own right? ;) It's as easy as just updating a few Configs.
 
 ### Configuring your Autopatcher
 The Launcher has a build-in Autopatcher it allows you to upload Updates if you need to, change things or you wanted to change some Styles. To do so head into the `package.json` which you find in the launchers root folder and edit 
