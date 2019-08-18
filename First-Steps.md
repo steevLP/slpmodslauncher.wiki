@@ -1,0 +1,2 @@
+# First Steps
+The First Steps to Your Working instance of SLPMods Launcher will be getting all Dependencies! Open a Command Prompt in the Launchers Root Folder and Type: `npm install` after doing that wait a few seconds it will install all needed Modules and create a Folder Called `node_modules`. If this Folder got created, you could technically already start it using `npm start` but you want your own Mod Packs don't you? ;) continue the Wiki to learn how you can do so.
